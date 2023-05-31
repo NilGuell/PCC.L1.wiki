@@ -40,3 +40,7 @@ However, not all measures showed a good performance, and even some of them showe
 Even if results didn't actually work out as expected (in terms of having a general consensus with previous works), great conclusions can be extracted. It's important before to try to understand the different results obtained comparing to previous literature. First of all, as it was said before, the heterogeneity of the patients made the task much more difficult as data was very different among patients so the algorithm performance could have been affected. Also in previous literature the data used was usually obtained from patients with a much more homogeneous data, as the suffered from the same type of epilepsy, and the same iEEG was done to them. 
 
 However, after seeing the results obtained, it's really interesting to see this work as a tool for further works as the results obtained are not strictly wrong, they just describe a different system that can perfectly be useful in the future.
+
+For further information about the subject, go to the complete work:
+
+1. Montano Hernández, María. Evaluating signal analysis results with machine learning algorithms: Application to electroencephalogram of epilepsy patients. 2017
