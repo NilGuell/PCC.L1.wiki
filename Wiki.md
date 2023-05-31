@@ -2,8 +2,16 @@ Welcome to the PCC.L1 wiki!
 
 **INTRODUCTION**
 
-Epilepsy is a very common neurological disease which can be described as "excessive or synchronous neuronal activity in the brain"[1]. This disease affects 50 million people worldwide and isn't always an availiable treatment for it. Some of the patients can be treated with anticonvulsive drugs but this type of treatment isn't always successful so the next option is the surgery. This intervention consists of resecting the focal area of the brain that causes the seizures, however, it's not that easy to find. 
+Epilepsy is a very common neurological disease which can be described as "excessive or synchronous neuronal activity in the brain"[1]. This disease affects 50 million people worldwide and isn't always an available treatment for it. Some of the patients can be treated with anticonvulsive drugs but this type of treatment isn't always successful so the next option is the surgery. This intervention consists of resecting the focal area of the brain that causes the seizures, however, it's not that easy to find. By using the data collected with electroencephalography (EEG) this focal area can be deduced. 
+
+EEG is a diagnosis and measuring technique that consists of the placement of electrodes in the patients scalp that monitor the brains electric activity during a time period. This type of technique is not aggressive but at the same time can show non-conclusive or not useful data, so a more dangerous procedure has to be done. This is the invasive electroencephalography (iEEG), which is similar to the regular EEG, but in this case the electrodes are placed over the brain surface or even inside the brain cortex. The data collected is much more richer but at the same time very patient independent. This is because as it's a very invasive technique not the same number of electrodes can be placed, or the locations can be very different. This is interesting because afterwards this data will have to be processed by the same algorithm for different patients, so that a generalized mechanism is found.
+
+**METHODOLOGY**
 
 In this work 12 different signal analysis techniques are studied, so that all dynamics of the brain activity are studied. This techniques consist of 8 linear, 2 non-linear and 2 surrogate corrected measures. This extensive list allows an intensive analysis of brain dynamics and its behavior. 
+
 <img width="618" alt="Captura de pantalla 2023-05-31 a les 23 08 31" src="https://github.com/NilGuell/PCC.L1/assets/132483243/7ef761b3-ccda-4661-9549-30e824b75e60">
-Figure 1 in Montano Hernández, María. Evaluating signal analysis results with machine learning algorithms: Application to electroencephalogram of epilepsy patients. 2017
+
+Table 1 in Montano Hernández, María. Evaluating signal analysis results with machine learning algorithms: Application to electroencephalogram of epilepsy patients. 2017
+
+This is a table where the different signal analysis name and type are shown. Next 
