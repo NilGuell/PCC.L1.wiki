@@ -30,4 +30,13 @@ However useful information was gathered through the discussion of this results. 
 
 Figure 1 in Montano Hernández, María. Evaluating signal analysis results with machine learning algorithms: Application to electroencephalogram of epilepsy patients. 2017 
 
-This are the results for one of the patients, more specifically the results for the Delta measure, one of the linear analysis techniques. In this case we can see that a clear pattern differenced by the delta activity. The rows marked with * are the ones that were resected after when the patients underwent surgery. As we can see the delta activity was considerably higher in the resected areas during the pre-ictal period
+This are the results for one of the patients, more specifically the results for the Delta measure, one of the linear analysis techniques. In this case we can see that a clear pattern differenced by the delta activity. The rows marked with * are the ones that were resected after when the patients underwent surgery. As we can see the delta activity was considerably higher in the resected areas during the pre-ictal period. The rest of the results for the different 12 signal analysis techniques are explained in the results section of the work.
+
+However, not all measures showed a good performance, and even some of them showed inverse behaviors between them.
+
+
+**DISCUSSION**
+
+Even if results didn't actually work out as expected (in terms of having a general consensus with previous works), great conclusions can be extracted. It's important before to try to understand the different results obtained comparing to previous literature. First of all, as it was said before, the heterogeneity of the patients made the task much more difficult as data was very different among patients so the algorithm performance could have been affected. Also in previous literature the data used was usually obtained from patients with a much more homogeneous data, as the suffered from the same type of epilepsy, and the same iEEG was done to them. 
+
+However, after seeing the results obtained, it's really interesting to see this work as a tool for further works as the results obtained are not strictly wrong, they just describe a different system that can perfectly be useful in the future.
