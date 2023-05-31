@@ -14,4 +14,6 @@ In this work 12 different signal analysis techniques are studied, so that all dy
 
 Table 1 in Montano Hernández, María. Evaluating signal analysis results with machine learning algorithms: Application to electroencephalogram of epilepsy patients. 2017
 
-This is a table where the different signal analysis name and type are shown. Next 
+This is a table where the different signal analysis name and type are shown. The linear measures focus on the linear dynamics of the brain. The non-linear ones try to describe the phase plane of the brain, however they can be limited by the stochastic structure of the data, so this is why the two surrogate connected measures are used. This measures try to make the non-linear dynamics answer strictly to non-linear dynamics by a substitution method. Each signal is described in more detail in the work.
+
+Afterwards the clustering algorithm is chosen. Looking and analyzing different previous works done before, the conclusion of the author is that for this work the best algorithm is the _k-means_.
